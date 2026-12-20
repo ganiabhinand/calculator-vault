@@ -1,4 +1,3 @@
-
 private fun evaluate(e: String): String {
     return try {
         val input = e.replace("×", "*")
